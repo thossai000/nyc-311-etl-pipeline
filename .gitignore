@@ -1,3 +1,7 @@
+# etc
+project_files/
+notes_for_int.md
+
 # Python
 __pycache__/
 *.py[cod]
